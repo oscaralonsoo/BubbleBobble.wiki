@@ -56,3 +56,15 @@ Una vez terminada la cinemática del ending desbloqueado empezarán a pasar los 
 Finalmente, aparece una pantalla final con un mensaje de que no es el único final del juego y les dará pistas a los jugadores mediante la llave expuesta en el centro de la pantalla.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daded062-d8fa-44ef-9136-0e1b7b2e3216)
+
+# HUD Analysis
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/88f20a0d-73b4-4d53-abc8-d260e660289a)
+
+In green is all the information for Player 1, at the top is their score and at the bottom is the number of hits they can take before dying.
+
+In blue is all the information for Player 2, at the top is their score and at the bottom is the number of hits they can take before dying.
+
+In red is the record score that the players have made.
+
+Finally, in yellow we have highlighted that they indicate in that corner of the level the number of the level you are on.
+
