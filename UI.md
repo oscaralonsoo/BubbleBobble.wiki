@@ -68,3 +68,5 @@ In red is the record score that the players have made.
 
 Finally, in yellow we have highlighted that they indicate in that corner of the level the number of the level you are on.
 
+## Sprite sheet of all the UI elements
+![spritesheets](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a3dab40a-e7a2-4058-baaf-9ded472fa423)
