@@ -264,7 +264,7 @@ Special items can appear that can defeat enemies or allow Bub and Bob to skip le
 
 There are 100 levels in Bubble Bobble. At the final level, the player faces the final boss of the game, Super Drunk. Super Drunk moves around the stage, throwing bottles at the player. Bub and Bob need to collect the Drug of Thunder to blow Thunder Bubbles. After being zapped enough times, Super Drunk is trapped in a bubble that Bub and Bob can pop to defeat him. After this, the two can rescue their girlfriends Betty and Patty, along with their parents, in the true ending.
 
-![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6329b83-d442-4048-bf10-025df5c0a87b)
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/75e4e250-5668-4f4c-a43e-6a45a02aed67)
 
 # Controls
 The arcade machine and the game have 4 control inputs: 
