@@ -22,6 +22,31 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
+**Food**
+<!--StartFragment-->
+Sprite | Name | Points
+-- | -- | --
+| Green Pepper | 10
+| Eggplant | 20
+| Carrot | 30
+| Onion | 40
+| Red Turnip | 50
+| Apple | 700
+| Tomato | 700
+| Cherry | 700
+| Strawberry | 700
+| Mushrrom| 100
+| Corn | 150
+| Fried Egg| 200
+| Lemon | 350
+| Tangerine| 400
+| Banana |500
+| Pear | 550
+| Watermelon | 600
+| Hamburguer | 2000
+| Pineapple | 5000
+<!--EndFragment-->
+
 ## Level 25
 **Items:**
 <!--StartFragment-->
