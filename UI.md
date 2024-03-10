@@ -27,5 +27,32 @@ La transición al siguiente nivel es un deslizamiento vertical del nivel que sup
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/85d66ed4-0590-4956-afc0-2dabdd1568c1)
 
+## Back to Main Menu
+En el caso de no llegar a superar el nivel, nos muestran el máximo nivel alcanzado por otro jugador en un mapa vertical simulando el mapa de los niveles y en que nivel nos encontramos nosotros.
 
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cb2bff0b-6d60-406d-aacb-f4d469846e36)
 
+Una vez visto el mapa nos salta la pantalla de game over.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f02ff788-667d-4f6d-ac3e-66b310c500c6)
+
+Después de eso pasamos a una pantalla donde nos indica cuantos créditos nos quedan en la parte inferior derecha, la marca de la empresa en la parte central inferior, los botones que tenemos que pulsar para generar al jugador 1 y jugador 2 y nos explican que con cierta cantidad de puntos nos darán unos bonus. En la parte superior de la pantalla podemos ver nuestro mejor puntaje y las vidas de los personajes.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1a7c04ff-3992-4bdd-935c-a43e7450fb7e)
+
+Una vez no nos quedan créditos, nos salen las mismas pantallas y luego nos redirige al menú principal.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f470070c-4fcc-474b-83b6-139cd2c2ffbe)
+
+## Credits
+Una vez completemos todos los niveles y completemos el juego, veremos la escena del final que hayamos desbloqueado.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/32d01174-666b-4de0-8755-6f051c6743c0)
+
+Una vez terminada la cinemática del ending desbloqueado empezarán a pasar los créditos.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/d0ad310b-a57a-4f06-9672-498c55c9ed66)
+
+Finalmente, aparece una pantalla final con un mensaje de que no es el único final del juego y les dará pistas a los jugadores mediante la llave expuesta en el centro de la pantalla.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daded062-d8fa-44ef-9136-0e1b7b2e3216)
