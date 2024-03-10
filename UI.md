@@ -1,59 +1,59 @@
 # Workflow of menus
 ## Start and Main menu
-La primera pantalla que vemos al iniciar el juego es directamente el titulo del propio juego con el nombre de la marca que lo ha creado y el año de salida al mercado. En la parte superior se puede ver el HUD de los jugadores.
+The first screen we see when starting the game is directly the title of the game itself with the name of the brand that created it and the year it was released to the market. At the top, you can see the HUD of the players.
 
 ![start](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/8b08379f-a1f3-4807-a7af-7f7abefae7d4)
 
-Justo después de esta pantalla vemos la solicitud de la máquina árcade para que el jugador introduzca una moneda para poder jugar.
+Right after this screen, we see the arcade machine’s request for the player to insert a coin to be able to play.
 
 ![insertCoin](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b16b8663-661f-46c1-909f-69e02e45dc23)
 
 ## Tutorial
-Mientras no hay créditos en la máquina, esta muestra un video de un tutorial enseñando como jugar.
+While there are no credits in the machine, it shows a video tutorial teaching how to play.
 
 ![tutorial](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1010e8a3-b93b-40c0-98e0-e741b6632165)
 
 ## Loading Screen
-Una vez insertamos una moneda o tenemos un crédito, empezamos la partida y entramos en esta pantalla de carga antes de que nos presenten el nivel 1.
+Once we insert a coin or have a credit, we start the game and enter this loading screen before level 1 is presented to us.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6304b41e-c3a7-4f5a-8c5e-4c13526d558c)
 
 ## In Game Scenes
-Una vez visto el tutorial y la partida carga, llegamos al primer nivel, si lo superamos pasamos al siguiente.
+Once the tutorial is seen and the game loads, we reach the first level, if we overcome it we move on to the next.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e3dc2515-8074-4cb6-aedb-f74abae144e2)
 
-La transición al siguiente nivel es un deslizamiento vertical del nivel que superamos hacia arriba y desde la parte baja de la pantalla aparece el nuevo nivel.
+The transition to the next level is a vertical slide of the level we overcame upwards and from the bottom of the screen, the new level appears.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/85d66ed4-0590-4956-afc0-2dabdd1568c1)
 
 ## Back to Main Menu
-En el caso de no llegar a superar el nivel, nos muestran el máximo nivel alcanzado por otro jugador en un mapa vertical simulando el mapa de los niveles y en que nivel nos encontramos nosotros.
+In case we do not manage to overcome the level, they show us the maximum level reached by another player on a vertical map simulating the map of the levels and at what level we are.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cb2bff0b-6d60-406d-aacb-f4d469846e36)
 
-Una vez visto el mapa nos salta la pantalla de game over.
+Once the map is seen, the game over screen jumps out.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f02ff788-667d-4f6d-ac3e-66b310c500c6)
 
-Después de eso pasamos a una pantalla donde nos indica cuantos créditos nos quedan en la parte inferior derecha, la marca de la empresa en la parte central inferior, los botones que tenemos que pulsar para generar al jugador 1 y jugador 2 y nos explican que con cierta cantidad de puntos nos darán unos bonus. En la parte superior de la pantalla podemos ver nuestro mejor puntaje y las vidas de los personajes.
+After that, we move on to a screen where it indicates how many credits we have left in the lower right part, the brand of the company in the lower central part, the buttons that we have to press to generate player 1 and player 2 and they explain to us that with a certain amount of points they will give us some bonuses. At the top of the screen, we can see our best score and the lives of the characters.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1a7c04ff-3992-4bdd-935c-a43e7450fb7e)
 
-Una vez no nos quedan créditos, nos salen las mismas pantallas y luego nos redirige al menú principal.
+Once we have no credits left, the same screens come out and then it redirects us to the main menu.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f470070c-4fcc-474b-83b6-139cd2c2ffbe)
 
 ## Credits
-Una vez completemos todos los niveles y completemos el juego, veremos la escena del final que hayamos desbloqueado.
+Once we complete all the levels and complete the game, we will see the ending scene that we have unlocked.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/32d01174-666b-4de0-8755-6f051c6743c0)
 
-Una vez terminada la cinemática del ending desbloqueado empezarán a pasar los créditos.
+Once the cinematic of the unlocked ending is finished, the credits will start to pass.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/d0ad310b-a57a-4f06-9672-498c55c9ed66)
 
-Finalmente, aparece una pantalla final con un mensaje de que no es el único final del juego y les dará pistas a los jugadores mediante la llave expuesta en el centro de la pantalla.
+Finally, a final screen appears with a message that it is not the only ending of the game and it will give clues to the players through the key exposed in the center of the screen.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daded062-d8fa-44ef-9136-0e1b7b2e3216)
 
