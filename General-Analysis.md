@@ -2,29 +2,32 @@
 _Bubble bobble cabinet sign_
 
 # Genre
-Bubble Bobble es un juego vertical de tipo plataforma donde las pantallas van cambiando scroleando verticalmente. 
-Este tipo de juegos se caracterizan en que el jugador debe superar niveles pasando por superficies en suspension, esquivando obstaculos y derrotando enemigos para cumplir su objetivo.
-El género plataformas nació en 1980 con la salida del juego Space Panic.
-![bbArcade](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ffad8c51-58ab-4066-9ddf-987f5cc94da5)
+Platform video games, also simply known as “platforms”, are a genre of video games characterized by having to walk, run, jump, or climb over a series of platforms and cliffs. These games usually present enemies that players must dodge or defeat while collecting objects to complete the game. Platform video games often use horizontal scrolling views to the left or right.
+
+An example of this genre is Bubble Bobble, a vertical platform game where the screens progressively advance vertically. In this type of games, the player must overcome levels, passing through suspended surfaces, dodging obstacles, and defeating enemies to achieve their goal.
+
+The platform genre was born in 1980 with the release of the game Space Panic, and since then it has evolved to include a variety of styles and subgenres, including games like Bubble Bobble that combine platform elements with other game genres.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f57a3230-a2e3-4b73-8f98-f3083f58b0b1)
 
 # Similar games
-Snow Bros:
+## Snow Bros
+Snow Bros was released in 1990 by Toaplan, in one of those displays of genius and inspiration by this company. It is another one of those mythic games due to its enormous success in the era of arcades. It is a very simple title to play and tremendously addictive, hence its great popularity.
 
-Snow bros fue lanzado en 1990 por Toaplan, en uno de esos alardes de genialidad e inspiración por parte de esta compañía. Es otro de esos juegos mitificados debido a su enorme éxito en la época de las recreativas. Es un título muy sencillo de jugar y tremendamente adictivo, de ahí su gran popularidad.
-![snowbros](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/2b943910-0db2-46a8-88f9-f2c17a909e3f)
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/4b07e8dd-8fc5-44bc-bb1a-5e119b6669bf)
 
-Tumple Pop:
+## Tumple Pop
+One of the well-reputed clones that came out later, specifically in 1991, was Tumble Pop by Data East, which is one of those games also very remembered and that has many similarities with Bubble Bobble.
 
-Uno de los clones con buena reputación que salió posteriormente, concretamente en 1991, fue Tumple Pop de Data East, que es uno de esos juegos también muy recordados y que posee muchas similitudes con Bubble Bobble.
-![tumblep](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/dd9a2be7-8b6d-42cd-9acd-900d49d8edd8)
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5fa85703-9993-4870-a346-c6d980e4d48e)
 
-Nightmare in the dark:
+## Nightmare in the dark
+Nightmare in the Dark, released in 2000 for Neo Geo MVS, is something like a Bubble Bobble with a gloomy aesthetic, where we turn enemies into fireballs. This time it is really a strict clone in every rule, as there are no significant differences from that one beyond the graphic aspect.
 
-Nightmare in the Dark lanzado en el año 2000 para Neo Geo MVS es algo así como un Bubble Bobble de estética tétrica, donde convertimos a los enemigos en bolas de fuego. Realmente esta vez se trata de un clon estricto en toda regla, ya que no existen diferencias significativas respecto aquel más allá del aspecto gráfico.
 ![retro-review-de-nightmare-in-the-dark_276814200](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/101aa797-d718-4073-a8ca-c6f468a5144b)
 
 # Technical profile
-Haciendo una búsqueda hemos encontrado una máquina árcade dedicada exclusivamente al videojuego de Bubble Bobble, a continuación dejamos las especificaciones de los componentes de la máquina:
+In a search, we found an arcade machine dedicated exclusively to the Bubble Bobble video game, below are the specifications of the machine components:
 
 **CPU**: Z80 (6Mhz) x2
 La máquina poseía dos CPU Z80 de 6 Mhz.
