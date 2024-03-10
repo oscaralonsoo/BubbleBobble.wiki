@@ -3,6 +3,14 @@ La historia que Taito diseño para Bubble Bobble cuenta que los dos jugadores se
 
 
 # Analysis of each level
+El juego tiene un total de 100 niveles, nosotros analizaremos 4 niveles + el jefe final. 
+Hemos escogido el nivel 3 especialmente porque tiene una mecánica especial que permite al jugador pasar de la parte inferior del mapa a la superior tirándose por un agujero
+## Stage 1
+## Stage 2
+## Stage 3
+## Stage 4
+## Stage 5
+
 **Items**
 <!--StartFragment-->
 Sprite | Name | Points | Description
