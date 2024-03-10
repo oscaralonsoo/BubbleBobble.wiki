@@ -1,1 +1,1 @@
-_Return_
+[_Return_]()
