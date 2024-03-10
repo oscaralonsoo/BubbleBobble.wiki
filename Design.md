@@ -1,7 +1,6 @@
 # Narrative structure
 La historia que Taito diseño para Bubble Bobble cuenta que los dos jugadores se encarnan en Bub y Bob, dos dragones con los que van a luchar contra los secuaces del villano Super Drunk durante 100 niveles para finalmente luchar contra el propio Super Drunk y recatar a sus amadas parejas que han sido secuestradas por el villano.
 
-
 # Analysis of each level
 El juego tiene un total de 100 niveles, nosotros analizaremos 4 niveles + el jefe final. 
 Hemos escogido el nivel 3 especialmente porque tiene una mecánica especial que permite al jugador pasar de la parte inferior del mapa a la superior tirándose por un agujero
@@ -20,6 +19,13 @@ Sprite | Name | Points | Description
 ![Green_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a7b44b63-da00-49e5-8fad-f4037bc4cde3)| Green Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 17 times
 ![Yellow_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ea1aadaf-2048-4e70-8c52-09fab3fb19e2)| Yellow Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 18 times
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
+<!--EndFragment-->
+
+**Monsters**
+<!--StartFragment-->
+Sprite | Name | Hits | Points
+-- | -- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b17a5ec8-0931-4bbc-89f1-ce01fa844bca)| Zen-chan | 1 | Depend on the food it drops
 <!--EndFragment-->
 
 **Food**
@@ -63,6 +69,13 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
+**Monsters**
+<!--StartFragment-->
+Sprite | Name | Hits | Points
+-- | -- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/541f2255-0126-40fa-a22d-2429ab7e629e) | Monsta | 1 | Depend on the food it drops
+<!--EndFragment-->
+
 **Food**
 <!--StartFragment-->
 Sprite | Name | Points
@@ -102,6 +115,13 @@ Sprite | Name | Points | Description
 ![Green_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a7b44b63-da00-49e5-8fad-f4037bc4cde3)| Green Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 17 times
 ![Yellow_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ea1aadaf-2048-4e70-8c52-09fab3fb19e2)| Yellow Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 18 times
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
+<!--EndFragment-->
+
+**Monsters**
+<!--StartFragment-->
+Sprite | Name | Hits | Points
+-- | -- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1635a2e9-babf-45b0-805d-b92f48d5f43e)| Drunk | 1 | Depend on the food it drops
 <!--EndFragment-->
 
 **Food**
@@ -145,6 +165,13 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
+**Monsters**
+<!--StartFragment-->
+Sprite | Name | Hits | Points
+-- | -- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1635a2e9-babf-45b0-805d-b92f48d5f43e)| Drunk | 1 | Depend on the food it drops
+<!--EndFragment-->
+
 **Food**
 <!--StartFragment-->
 Sprite | Name | Points
@@ -171,28 +198,11 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 100 - Boss
+**Monsters**
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5f046356-f562-4e3c-a402-cf4d19f23c0f)| Super Drunk | 20 - 25 | 1000000
-<!--EndFragment-->
-
-
-
-
-
-**Monsters**
-<!--StartFragment-->
-Sprite | Name | Hits | Description
--- | -- | -- | --
-  | Zen-chan | 1 | Depend on the food it drops
-<!--EndFragment-->
-
-**Food**
-<!--StartFragment-->
-Sprite | Name | Points | Description
--- | -- | -- | --
-  | Zen-chan | 1 | Depend on the food it drops
 <!--EndFragment-->
 
 # Gameplay
