@@ -18,14 +18,14 @@ David Subirats ([@Deivid13SB](https://github.com/Deivid13SB))
 ![teamPhoto](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/210c291c-2b79-471f-9eed-3b3f1f7de9e0)
 
 # Sections Index
-1.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis)
+1.[General analysis](https://github.com/oscaralonsoo/BubbleBobble/wiki/General-Analysis)
 
-2.[Design](https://github.com/AdrianFR99/RedPill-Project1/wiki/Design)
+2.[Design](https://github.com/oscaralonsoo/BubbleBobble/wiki/Design)
 
-3.[UI](https://github.com/AdrianFR99/RedPill-Project1/wiki/UI)
+3.[UI](https://github.com/oscaralonsoo/BubbleBobble/wiki/UI)
 
-4.[Audio](https://github.com/AdrianFR99/RedPill-Project1/wiki/Audio)
+4.[Audio](https://github.com/oscaralonsoo/BubbleBobble/wiki/Audio)
 
-5.[Art](https://github.com/AdrianFR99/RedPill-Project1/wiki/Art)
+5.[Art](https://github.com/oscaralonsoo/BubbleBobble/wiki/Art)
 
-6.[External links](https://github.com/RedPillStudios/Last-Resort-Project/wiki/External-links)
+6.[External links](https://github.com/oscaralonsoo/BubbleBobble/wiki/External Links)
