@@ -40,6 +40,7 @@ Estaba preparada para 2 jugadores con 1 joystick de 8-vías y 2 botones por juga
 
 # History of the game
 Bubble Bobble es un juego de plataformas creado por Taito y lanzado en el año 1986 para máquinas recreativas, con el paso de los años y gracias a su popularidad fue adaptado para más plataformas, pero nos centraremos en la versión árcade. 
-Taito es una empresa japonesa creada por el empresario ucraniano Michael Kogan en el año 1953. Taito se dio a conocer en el año 1978 cuando lanzaron al mercado el juego Space Invaders, un juego que despego exponencialmente su popularidad y la de la empresa que lo creo.
 
 ![320px-Taito_logo svg](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5cad7a4f-14ac-4195-85b7-9ac16f8b4f89)
+
+Taito es una empresa japonesa creada por el empresario ucraniano Michael Kogan en el año 1953. Taito se dio a conocer en el año 1978 cuando lanzaron al mercado el juego Space Invaders, un juego que despego exponencialmente su popularidad y la de la empresa que lo creo.
