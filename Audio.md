@@ -14,4 +14,4 @@ Game Over | Game Over | ![image](https://github.com/oscaralonsoo/BubbleBobble/as
 <!--EndFragment-->
 
 # SFX - List of effects
-Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire SFX folder.
+Click [here](https://github.com/oscaralonsoo/BubbleBobble/tree/main/Sprites/SFX) to check the entire SFX folder.
