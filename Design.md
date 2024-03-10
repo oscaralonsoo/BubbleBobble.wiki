@@ -27,24 +27,24 @@ Sprite | Name | Points | Description
 Sprite | Name | Points
 -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0b0efe0e-a25d-4411-ac43-6cc0b1c45daa) | Green Pepper | 10
-| Eggplant | 20
-| Carrot | 30
-| Onion | 40
-| Red Turnip | 50
-| Apple | 700
-| Tomato | 700
-| Cherry | 700
-| Strawberry | 700
-| Mushrrom| 100
-| Corn | 150
-| Fried Egg| 200
-| Lemon | 350
-| Tangerine| 400
-| Banana |500
-| Pear | 550
-| Watermelon | 600
-| Hamburguer | 2000
-| Pineapple | 5000
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a9a8ea84-5567-49a6-a490-eacef1eddea0) | Eggplant | 20
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/43f60c13-b4ac-4e86-8764-c8743a53cbfe) | Carrot | 30
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/81d79741-5c29-4ee7-8961-eb5ba08c86b1) | Onion | 40
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f311cce8-f5ca-4dd6-86bf-fb9e77818378) | Red Turnip | 50
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cac37b29-6c6a-45cb-822d-260e8680d883) | Apple | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a70db44b-dea8-4862-a09b-6d90234d559c) | Tomato | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0979e2cf-4f29-4143-b2c0-b82afc3c86fe) | Cherry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/62f4d894-bb70-4534-977c-d39ba3540edd) | Strawberry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b404c0b4-30c8-4d54-b99e-12be41d5ae1c) | Mushrrom| 100
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/9c2d4593-d41b-41bb-a518-29536b59e07b) | Corn | 150
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/aff208f8-de5f-4310-b2bb-5c9e01240c93) | Fried Egg| 200
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6f6fdd1-b121-444a-b05c-5ebe9fdf4322) | Lemon | 350
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6d2f01eb-9353-437a-9657-ec7ab664b33c) | Tangerine| 400
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5ebe2bc6-b204-4a6e-aa2f-756bb97d0ca4) | Banana |500
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cf85ad3b-8ae5-4b15-b33a-dd04131649f7) | Pear | 550
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ef6b7d86-2ff5-4c0e-87a8-11eecaed3b37) | Watermelon | 600
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/927bcaea-854c-4d00-b20d-e16eed34cd64) | Hamburguer | 2000
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
 
 ## Level 25
@@ -63,6 +63,31 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
+**Food**
+<!--StartFragment-->
+Sprite | Name | Points
+-- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0b0efe0e-a25d-4411-ac43-6cc0b1c45daa) | Green Pepper | 10
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a9a8ea84-5567-49a6-a490-eacef1eddea0) | Eggplant | 20
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/43f60c13-b4ac-4e86-8764-c8743a53cbfe) | Carrot | 30
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/81d79741-5c29-4ee7-8961-eb5ba08c86b1) | Onion | 40
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f311cce8-f5ca-4dd6-86bf-fb9e77818378) | Red Turnip | 50
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cac37b29-6c6a-45cb-822d-260e8680d883) | Apple | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a70db44b-dea8-4862-a09b-6d90234d559c) | Tomato | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0979e2cf-4f29-4143-b2c0-b82afc3c86fe) | Cherry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/62f4d894-bb70-4534-977c-d39ba3540edd) | Strawberry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b404c0b4-30c8-4d54-b99e-12be41d5ae1c) | Mushrrom| 100
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/9c2d4593-d41b-41bb-a518-29536b59e07b) | Corn | 150
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/aff208f8-de5f-4310-b2bb-5c9e01240c93) | Fried Egg| 200
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6f6fdd1-b121-444a-b05c-5ebe9fdf4322) | Lemon | 350
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6d2f01eb-9353-437a-9657-ec7ab664b33c) | Tangerine| 400
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5ebe2bc6-b204-4a6e-aa2f-756bb97d0ca4) | Banana |500
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cf85ad3b-8ae5-4b15-b33a-dd04131649f7) | Pear | 550
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ef6b7d86-2ff5-4c0e-87a8-11eecaed3b37) | Watermelon | 600
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/927bcaea-854c-4d00-b20d-e16eed34cd64) | Hamburguer | 2000
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
+<!--EndFragment-->
+
 ## Level 50
 **Items:**
 <!--StartFragment-->
@@ -79,6 +104,31 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
+**Food**
+<!--StartFragment-->
+Sprite | Name | Points
+-- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0b0efe0e-a25d-4411-ac43-6cc0b1c45daa) | Green Pepper | 10
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a9a8ea84-5567-49a6-a490-eacef1eddea0) | Eggplant | 20
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/43f60c13-b4ac-4e86-8764-c8743a53cbfe) | Carrot | 30
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/81d79741-5c29-4ee7-8961-eb5ba08c86b1) | Onion | 40
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f311cce8-f5ca-4dd6-86bf-fb9e77818378) | Red Turnip | 50
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cac37b29-6c6a-45cb-822d-260e8680d883) | Apple | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a70db44b-dea8-4862-a09b-6d90234d559c) | Tomato | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0979e2cf-4f29-4143-b2c0-b82afc3c86fe) | Cherry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/62f4d894-bb70-4534-977c-d39ba3540edd) | Strawberry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b404c0b4-30c8-4d54-b99e-12be41d5ae1c) | Mushrrom| 100
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/9c2d4593-d41b-41bb-a518-29536b59e07b) | Corn | 150
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/aff208f8-de5f-4310-b2bb-5c9e01240c93) | Fried Egg| 200
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6f6fdd1-b121-444a-b05c-5ebe9fdf4322) | Lemon | 350
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6d2f01eb-9353-437a-9657-ec7ab664b33c) | Tangerine| 400
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5ebe2bc6-b204-4a6e-aa2f-756bb97d0ca4) | Banana |500
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cf85ad3b-8ae5-4b15-b33a-dd04131649f7) | Pear | 550
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ef6b7d86-2ff5-4c0e-87a8-11eecaed3b37) | Watermelon | 600
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/927bcaea-854c-4d00-b20d-e16eed34cd64) | Hamburguer | 2000
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
+<!--EndFragment-->
+
 ## Level 75
 **Items:**
 <!--StartFragment-->
@@ -93,6 +143,31 @@ Sprite | Name | Points | Description
 ![Green_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a7b44b63-da00-49e5-8fad-f4037bc4cde3)| Green Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 17 times
 ![Yellow_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ea1aadaf-2048-4e70-8c52-09fab3fb19e2)| Yellow Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 18 times
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
+<!--EndFragment-->
+
+**Food**
+<!--StartFragment-->
+Sprite | Name | Points
+-- | -- | --
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0b0efe0e-a25d-4411-ac43-6cc0b1c45daa) | Green Pepper | 10
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a9a8ea84-5567-49a6-a490-eacef1eddea0) | Eggplant | 20
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/43f60c13-b4ac-4e86-8764-c8743a53cbfe) | Carrot | 30
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/81d79741-5c29-4ee7-8961-eb5ba08c86b1) | Onion | 40
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f311cce8-f5ca-4dd6-86bf-fb9e77818378) | Red Turnip | 50
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cac37b29-6c6a-45cb-822d-260e8680d883) | Apple | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/a70db44b-dea8-4862-a09b-6d90234d559c) | Tomato | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0979e2cf-4f29-4143-b2c0-b82afc3c86fe) | Cherry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/62f4d894-bb70-4534-977c-d39ba3540edd) | Strawberry | 700
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b404c0b4-30c8-4d54-b99e-12be41d5ae1c) | Mushrrom| 100
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/9c2d4593-d41b-41bb-a518-29536b59e07b) | Corn | 150
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/aff208f8-de5f-4310-b2bb-5c9e01240c93) | Fried Egg| 200
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6f6fdd1-b121-444a-b05c-5ebe9fdf4322) | Lemon | 350
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6d2f01eb-9353-437a-9657-ec7ab664b33c) | Tangerine| 400
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5ebe2bc6-b204-4a6e-aa2f-756bb97d0ca4) | Banana |500
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/cf85ad3b-8ae5-4b15-b33a-dd04131649f7) | Pear | 550
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ef6b7d86-2ff5-4c0e-87a8-11eecaed3b37) | Watermelon | 600
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/927bcaea-854c-4d00-b20d-e16eed34cd64) | Hamburguer | 2000
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
 
 ## Level 100 - Boss
