@@ -69,5 +69,30 @@ In red is the record score that the players have made.
 Finally, in yellow we have highlighted that they indicate in that corner of the level the number of the level you are on.
 
 ## Sprite sheet of all the UI elements
-![spritesheets](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ae964b6f-97a7-40db-b18b-7dfb82b016f3)
+### UI sign
 
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/05db8867-d198-42d7-8f89-e7dcddf8f9d8)
+
+### UI player congrats
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6beb0a38-95a3-4d6e-9c3a-6d5dbd32580b)
+
+### UI Nums
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f8c59ff6-47b9-48fb-a397-f49feb6d884e)
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/7309ea75-e391-4bf3-8f57-67025ec06369)
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5e37933b-2493-437c-9461-91e5d9a442a9)
+
+### UI extendil
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/393b12b9-1a33-4947-9656-ed158f7cf358)
+
+### UI extend
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/49f3af76-4191-4eb4-9712-3af2dd4b8ccd)
+
+### Health Dragons
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/228c485d-41f3-4c29-a069-4557be0f553d)
