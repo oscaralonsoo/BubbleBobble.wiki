@@ -278,3 +278,5 @@ With the joystick, you control the movement of your character.
 With the first button, you shoot the bubbles. 
 With the second button, you jump.
 
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/52944f7c-aacf-4694-bee6-e9f197daa9fc)
+
