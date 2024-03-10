@@ -1,5 +1,5 @@
 # Game Music
-Click [here](https://drive.google.com/drive/folders/1a2YTYqZ2TkMZqvnY3hOvyK638zHKg_9Z?usp=sharing) to check the entire music folder.
+Click [here](https://github.com/oscaralonsoo/BubbleBobble/tree/main/Sprites/Music) to check the entire music folder.
 <!--StartFragment-->
 Level | Music | Image of when it starts
 -- | -- | --
