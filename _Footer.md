@@ -1,1 +1,1 @@
-[_Return_]()
+[_Return_](https://github.com/oscaralonsoo/BubbleBobble/wiki)
