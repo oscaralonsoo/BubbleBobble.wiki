@@ -56,6 +56,9 @@ Sprite | Name | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
 
+### Collider Layout
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/58c749b4-a354-4bc8-b31d-c069935e7b5b)
+
 ## Level 25
 ### Difficulty
 Easy
@@ -106,6 +109,9 @@ Sprite | Name | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/927bcaea-854c-4d00-b20d-e16eed34cd64) | Hamburguer | 2000
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
+
+### Collider Layout
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/7a077256-5394-40c2-9f1e-71ff6fe7d9c5)
 
 ## Level 50
 ### Difficulty
@@ -158,6 +164,9 @@ Sprite | Name | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
 
+### Collider Layout
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/72342055-8e83-47e3-9c71-526fe5d72c21)
+
 ## Level 75
 ### Difficulty
 Easy
@@ -209,6 +218,9 @@ Sprite | Name | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/44e46ab3-3d60-444a-879a-5031952c9034) | Pineapple | 5000
 <!--EndFragment-->
 
+### Collider Layout
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/dbdf7ecf-f41a-4e10-a024-25f4e835d9e1)
+
 ## Level 100 - Boss
 ### Difficulty
 Easy
@@ -219,6 +231,9 @@ Sprite | Name | Hits | Points
 -- | -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/5f046356-f562-4e3c-a402-cf4d19f23c0f)| Super Drunk | 20 - 25 | 1000000
 <!--EndFragment-->
+
+### Collider Layout
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/dff5e57e-70f1-4ff7-a91e-b582906d3db0)
 
 # Gameplay
 El objetivo principal del juego es superar los 100 niveles, eliminando a todos los enemigos y obteniendo puntos de la comida que suelten al ser derrotados. También puedes obtener mejoras con objetos que aparecen en el mapa si cumples con los requisitos que pide cada objeto.
