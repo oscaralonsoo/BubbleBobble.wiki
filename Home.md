@@ -4,7 +4,8 @@
 _Watermelon Studios logo_
 
 # Game Title
-![gameLogo](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f8cd12fb-eb46-4f92-b597-4565a2a1bff7)
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/6cbc5d88-710e-4ae2-b589-81e2865009d1)
+
 _Bubble Bobble logo_
 
 # Game Description
