@@ -10,9 +10,9 @@ _Bubble Bobble logo_
 El juego Bubble Bobble consiste en que los jugadores se encarnen en los 2 dragoncitos protagonistas Bub y Bob, con ellos emprenden su aventura para rescatar a sus novias del villano Super Drunk.
 
 # Team Members
-Oscar Alonso ([@oscaralonsoo](https://github.com/oscaralonsoo))
+**Code**: Oscar Alonso ([@oscaralonsoo](https://github.com/oscaralonsoo))
 
-David Subirats ([@Deivid13SB](https://github.com/Deivid13SB))
+**Art/Design**: David Subirats ([@Deivid13SB](https://github.com/Deivid13SB))
 
 # Team Photo
 ![teamPhoto](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/210c291c-2b79-471f-9eed-3b3f1f7de9e0)
