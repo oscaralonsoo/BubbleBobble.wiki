@@ -32,3 +32,6 @@ In this level, we observe a vector pattern in the cubes colored with shades of r
 In this level, we observe a mesh pattern that highlights the dimensions of each block individually colored with a superiority of the red color and detailed with yellow tones. The structure is very basic, we observe small platforms to move in the vertical axis with items at the top. In this level, we face the final boss Super Drunk and we see the beloved ones of the protagonists in bubbles waiting to be saved.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daa4a857-4b09-4994-b7d4-c71b44d8e865)
+
+## Sprites
+Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Art Sprite folder.
