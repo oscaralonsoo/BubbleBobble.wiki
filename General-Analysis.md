@@ -8,6 +8,8 @@ An example of this genre is Bubble Bobble, a vertical platform game where the sc
 
 The platform genre was born in 1980 with the release of the game Space Panic, and since then it has evolved to include a variety of styles and subgenres, including games like Bubble Bobble that combine platform elements with other game genres.
 
+There is no concrete information on the market positioning of Bubble Bobble, what we do know is that it gained a lot of popularity for its revolutionary gameplay, curious design and graphic style.
+
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f57a3230-a2e3-4b73-8f98-f3083f58b0b1)
 
 # Similar games
