@@ -245,18 +245,36 @@ Sprite | Name | Hits | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/dff5e57e-70f1-4ff7-a91e-b582906d3db0)
 
 # Gameplay
-El objetivo principal del juego es superar los 100 niveles, eliminando a todos los enemigos y obteniendo puntos de la comida que suelten al ser derrotados. También puedes obtener mejoras con objetos que aparecen en el mapa si cumples con los requisitos que pide cada objeto.
-Con estos items puedes cambiar el tipo de burbujas que disparas, moverte de formas distintas y mucho más…
- 
-El objetivo con más relevancia es derrotar a Super Drunk y rescatar a las amadas de los protagonistas.
+Each player controls one of the two dragons, Bub and Bob. The player can jump on platforms and blow bubbles to trap enemies inside, which Bub and Bob can pop to defeat the trapped enemies, leaving behind collectible items which are worth points. Bub and Bob can jump on bubbles to reach higher platforms, which are unreachable by jumping normally. After defeating all the enemies in a level, the player proceeds to the next stage.
+
+If the player takes too long to complete a level, a message appears on the screen that says "Hurry Up!", and the enemies turn angry, which is indicated by them turning red and moving faster. If the stage is not cleared soon afterwards, an invincible enemy known as Skel-Monsta appears and pursues Bub and Bob. The Skel-Monsta disappears after the player either defeats all the enemies or loses a life.
+
+Certain levels contain Special Bubbles (Thunder, Water and Fire). Bub and Bob can activate these by popping them in the opposite direction they want the element to go.
+
+1. Thunder Bubbles send a lightning bolt flying horizontally across the screen, defeating all enemies in its path. 
+
+2. Water Bubbles send a torrent of water down through the level, sweeping up enemies until it reaches the bottom.
+3. Fire Bubbles create a small flame which lands on the ground, setting fire to the surrounding area, which defeats any enemies that make contact with it. 
+
+Bub and Bob are paralyzed by any fire or lightning that touch them, but they can use water to traverse around a level. 
+
+There is also a rare bubble, simply known as the Special Bubble, that has a 1 in 4096 chance of appearing. If popped, it gives Bub and Bob fire breath for 5 rounds.
+
+Special items can appear that can defeat enemies or allow Bub and Bob to skip levels. If Bub and Bob do not lose any lives up to certain points, secret doors appear that take them to a secret room with numerous gems to collect as well as cryptic messages on getting the true ending. If they take too long in the room, however, an enemy known as Rasca[l](https://bubblebobble.fandom.com/wiki/Rascal) appears and chases them in a manner similar to that of Skel-Monsta.
+
+There are 100 levels in Bubble Bobble. At the final level, the player faces the final boss of the game, Super Drunk. Super Drunk moves around the stage, throwing bottles at the player. Bub and Bob need to collect the Drug of Thunder to blow Thunder Bubbles. After being zapped enough times, Super Drunk is trapped in a bubble that Bub and Bob can pop to defeat him. After this, the two can rescue their girlfriends Betty and Patty, along with their parents, in the true ending.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e6329b83-d442-4048-bf10-025df5c0a87b)
 
 # Controls
-La máquina árcade y el juego tienen 4 control inputs:
-Botón Start
-Joystick
-Botón 1 (B)
-Botón 2 (A)
+The arcade machine and the game have 4 control inputs: 
 
-Con el joystick controlas el movimiento de tu personaje.
-Con el primer botón disparas las burbujas.
-Con el segundo botón saltas.
+* Start Button 
+* Joystick 
+* Button 1 (B) 
+* Button 2 (A)
+
+With the joystick, you control the movement of your character. 
+With the first button, you shoot the bubbles. 
+With the second button, you jump.
+
