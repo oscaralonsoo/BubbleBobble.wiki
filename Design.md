@@ -6,7 +6,7 @@ El juego tiene un total de 100 niveles, nosotros analizaremos 4 niveles + el jef
 Hemos escogido el nivel 3 especialmente porque tiene una mecánica especial que permite al jugador pasar de la parte inferior del mapa a la superior tirándose por un agujero
 
 ## Level 3
-**Items:**
+### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
 -- | -- | -- | --
@@ -21,14 +21,14 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
-**Monsters**
+### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/b17a5ec8-0931-4bbc-89f1-ce01fa844bca)| Zen-chan | 1 | Depend on the food it drops
 <!--EndFragment-->
 
-**Food**
+### Food
 <!--StartFragment-->
 Sprite | Name | Points
 -- | -- | --
@@ -54,7 +54,7 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 25
-**Items:**
+### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
 -- | -- | -- | --
@@ -69,7 +69,7 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
-**Monsters**
+### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
@@ -102,7 +102,7 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 50
-**Items:**
+### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
 -- | -- | -- | --
@@ -117,14 +117,14 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
-**Monsters**
+### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1635a2e9-babf-45b0-805d-b92f48d5f43e)| Drunk | 1 | Depend on the food it drops
 <!--EndFragment-->
 
-**Food**
+### Food
 <!--StartFragment-->
 Sprite | Name | Points
 -- | -- | --
@@ -150,7 +150,7 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 75
-**Items:**
+### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
 -- | -- | -- | --
@@ -165,14 +165,14 @@ Sprite | Name | Points | Description
 ![Purple_Potion_BB](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f6fccb4d-e863-4420-bbb8-459843059a78)| Purple Holy Water | 300 | Appears after falling through the bottom of the screen and out the top 19 times
 <!--EndFragment-->
 
-**Monsters**
+### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/1635a2e9-babf-45b0-805d-b92f48d5f43e)| Drunk | 1 | Depend on the food it drops
 <!--EndFragment-->
 
-**Food**
+### Food
 <!--StartFragment-->
 Sprite | Name | Points
 -- | -- | --
@@ -198,7 +198,7 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 100 - Boss
-**Monsters**
+### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
 -- | -- | -- | --
