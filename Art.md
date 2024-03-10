@@ -33,5 +33,5 @@ In this level, we observe a mesh pattern that highlights the dimensions of each 
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daa4a857-4b09-4994-b7d4-c71b44d8e865)
 
-## Sprites
+# Sprites
 Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Art Sprite folder.
