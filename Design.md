@@ -26,7 +26,7 @@ Sprite | Name | Points | Description
 <!--StartFragment-->
 Sprite | Name | Points
 -- | -- | --
-| Green Pepper | 10
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/0b0efe0e-a25d-4411-ac43-6cc0b1c45daa) | Green Pepper | 10
 | Eggplant | 20
 | Carrot | 30
 | Onion | 40
