@@ -12,10 +12,10 @@ El juego Bubble Bobble consiste en que los jugadores se encarnen en los 2 dragon
 # Team Members
 Oscar Alonso ([@oscaralonsoo](https://github.com/oscaralonsoo))
 
-David Subirats Bonet ([@Deivid13SB](https://github.com/Deivid13SB))
+David Subirats ([@Deivid13SB](https://github.com/Deivid13SB))
 
-#Team Photo
-
+# Team Photo
+![teamPhoto](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/210c291c-2b79-471f-9eed-3b3f1f7de9e0)
 
 # Sections Index
 1.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis)
