@@ -28,7 +28,7 @@ En este nivel observamos un patrón vectorial en los cubos coloreado con tonos r
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/54d5ca9d-675d-4654-8579-e78120364bc9)
 
-## Level 100
+## Level 100 - Boss
 En este nivel observamos un patrón de malla que remarca las dimensiones de cada bloque individualmente coloreado con una superioridad del color rojo y detallado con tonos amarillos. La estructura es muy básica, observamos pequeñas plataformas para movernos en el eje vertical con items en la parte superior. En este nivel nos enfrentamos al jefe final Super Drunk y vemos a las amadas de los protagonistas en burbujas esperando a ser salvadas.
 
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/daa4a857-4b09-4994-b7d4-c71b44d8e865)
