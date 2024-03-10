@@ -1,11 +1,18 @@
 # Narrative structure
-La historia que Taito diseño para Bubble Bobble cuenta que los dos jugadores se encarnan en Bub y Bob, dos dragones con los que van a luchar contra los secuaces del villano Super Drunk durante 100 niveles para finalmente luchar contra el propio Super Drunk y recatar a sus amadas parejas que han sido secuestradas por el villano.
+In the plot of the game, the brothers Bub and Bob, who have been transformed into dragons, embark on a mission to rescue their girlfriends from a world known as the Cave of Monsters. To achieve their goal, they must overcome 100 levels of increasing difficulty in the Cave of Monsters. In each level, Bub and Bob must defeat each enemy present by trapping them in bubbles that they blow from their mouths and then popping the bubbles. The enemies then drop bonus items when they hit the ground.
+
+At the end of the game, after fighting against Super Drunk at level 100 in cooperative mode, it is revealed that Bub, Bob, and their girlfriends are humans transformed by magic and that Bub and Bob’s parents were also kidnapped.
+
+The narrative structure of Bubble Bobble is simple but effective, providing a context for the action of the game and motivating players to progress through the levels. Although the story is minimal, it serves to bring the game world and its characters to life.
+
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/f7bdbda7-8d16-4aee-b8a8-83672bcb5f9d)
 
 # Analysis of each level
-El juego tiene un total de 100 niveles, nosotros analizaremos 4 niveles + el jefe final. 
-Hemos escogido el nivel 3 especialmente porque tiene una mecánica especial que permite al jugador pasar de la parte inferior del mapa a la superior tirándose por un agujero
+The game has a total of 100 levels, we will analyze 4 levels + the final boss. We have chosen level 3 especially because it has a special mechanic that allows the player to go from the bottom of the map to the top by falling through a hole.
 
 ## Level 3
+Level with connection between the floor and the ceiling through holes
+
 ### Difficulty
 Easy
 
@@ -114,6 +121,8 @@ Sprite | Name | Points
 ![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/7a077256-5394-40c2-9f1e-71ff6fe7d9c5)
 
 ## Level 50
+This level has an easter egg, a door can appear in the middle of the level, if you take it, it takes you directly to level 70
+
 ### Difficulty
 Easy
 
@@ -223,7 +232,7 @@ Sprite | Name | Points
 
 ## Level 100 - Boss
 ### Difficulty
-Easy
+Medium
 
 ### Monsters
 <!--StartFragment-->
