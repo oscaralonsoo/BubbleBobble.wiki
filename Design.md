@@ -6,6 +6,9 @@ El juego tiene un total de 100 niveles, nosotros analizaremos 4 niveles + el jef
 Hemos escogido el nivel 3 especialmente porque tiene una mecánica especial que permite al jugador pasar de la parte inferior del mapa a la superior tirándose por un agujero
 
 ## Level 3
+### Difficulty
+Easy
+
 ### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
@@ -54,6 +57,9 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 25
+### Difficulty
+Easy
+
 ### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
@@ -102,6 +108,9 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 50
+### Difficulty
+Easy
+
 ### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
@@ -150,6 +159,9 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 75
+### Difficulty
+Easy
+
 ### Items
 <!--StartFragment-->
 Sprite | Name | Points | Description
@@ -198,6 +210,9 @@ Sprite | Name | Points
 <!--EndFragment-->
 
 ## Level 100 - Boss
+### Difficulty
+Easy
+
 ### Monsters
 <!--StartFragment-->
 Sprite | Name | Hits | Points
