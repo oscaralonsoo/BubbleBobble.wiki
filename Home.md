@@ -1,5 +1,6 @@
 # Watermelon Studios
-![Logo](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/652bd4a6-4029-4aa2-9005-4f5a7bbbea17)
+![image](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/e3857d45-cbb4-4b4f-9cb2-10be450bf0b8)
+
 _Watermelon Studios logo_
 
 # Game Title
