@@ -2,7 +2,7 @@
 _Bubble bobble cabinet sign_
 
 # Genre
-El bubble bobble es un juego vertical de tipo plataforma donde las pantallas van cambiando scroleando verticalmente. 
+Bubble Bobble es un juego vertical de tipo plataforma donde las pantallas van cambiando scroleando verticalmente. 
 Este tipo de juegos se caracterizan en que el jugador debe superar niveles pasando por superficies en suspension, esquivando obstaculos y derrotando enemigos para cumplir su objetivo.
 El género plataformas nació en 1980 con la salida del juego Space Panic.
 ![bbArcade](https://github.com/oscaralonsoo/BubbleBobble/assets/104200394/ffad8c51-58ab-4066-9ddf-987f5cc94da5)
